@@ -1,4 +1,4 @@
-Github Repo
+Github Repo : https://github.com/Swachha001/springboot_cognitive_skills_assesment
 
 Spring Boot assessment
 
